@@ -14,7 +14,7 @@
 | [Lan](rules/Lan.arrs) | 18 | DIRECT | 局域网 / 私有地址、`.local`、`.home.arpa` |
 | [AppleDirect](rules/AppleDirect.arrs) | 176 | DIRECT | App Store 下载、系统更新、地图、Siri、推送、中国区 iCloud 等国内 CDN 域名 + Apple 中国 IP 段 |
 | [AppleProxy](rules/AppleProxy.arrs) | 28 | US 节点 | `apple.com`、`icloud.com`、`mzstatic.com` 等宽后缀兜底 + Apple IP 段 |
-| [Instagram-Muse](rules/Instagram-Muse.arrs) | 58 | LAX 节点 | Instagram + Muse + WhatsApp（Anywhere 自带规则没有这三家） |
+| [Instagram-Muse](rules/Instagram-Muse.arrs) | 58 | SJC 节点 | Instagram + Muse + WhatsApp（Anywhere 自带规则没有这三家） |
 | [OpenAI](rules/OpenAI.arrs) | 13 | US 节点 | 可选。只用网页版 ChatGPT 时自带规则已够；用 OpenAI API / Sora / Codex 再加 |
 
 订阅地址（raw 直链）：
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/OpenAI.arrs
 注意：
 
 - `routing = 1` 只在首次导入时把 Lan / AppleDirect 设为 DIRECT；订阅刷新不会改本地动作。
-- AppleProxy / Instagram-Muse / OpenAI 导入后**必须手动指定具体节点**。留 Default 会降到最低层被其它规则压过；选通用 PROXY 会走默认节点（FRA），不是 US / LAX。
+- AppleProxy / Instagram-Muse / OpenAI 导入后**必须手动指定具体节点**。留 Default 会降到最低层被其它规则压过；选通用 PROXY 会走默认节点（FRA），不是 US。
 - AppleDirect 与 AppleProxy 同为自定义层时，更具体的直连域名（如 `a1.mzstatic.com`、`itunes.apple.com`）优先于 AppleProxy 的宽后缀（`mzstatic.com`、`apple.com`），顺序不用调。
 - AppleDirect 里 `itunes.apple.com`、`music.apple.com`、`store.apple.com` 直连是有意的：App Store 地区由 Apple ID 账号区域决定，不受出口 IP 影响，直连还能走国内 CDN。
 
@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/OpenAI.arrs
 | AppleProxy（本仓库） | US 节点 |
 | Direct-1 / Direct-2（surge-rules-anywhere） | DIRECT |
 | CN-CIDR（surge-rules-anywhere） | DIRECT |
-| Instagram-Muse（本仓库） | LAX 节点 |
+| Instagram-Muse（本仓库） | SJC 节点 |
 | EMBY（个人） | 按原样 |
 | OpenAI（本仓库，可选） | US 节点 |
 

@@ -1,5 +1,5 @@
 # Instagram-Muse-WhatsApp (Anywhere .arrs)
-# 由 encore 自建 Egern 规则转换；精确域名转为后缀（Anywhere 无精确域名类型，会连带子域名）；ASN 规则 Anywhere 不支持，已省略。建议出口：LAX。
+# 由 encore 自建 Egern 规则转换；精确域名转为后缀（Anywhere 无精确域名类型，会连带子域名）；ASN 规则 Anywhere 不支持，已省略。建议出口：SJC（US）。
 # 导入后在 Anywhere Routing 里给本规则集指定出口节点；文件本身不指定节点。
 
 name = Instagram-Muse-WhatsApp
