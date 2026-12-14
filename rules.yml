@@ -1,0 +1,6 @@
+rules:
+  - name: Direct
+    source: ruleset/direct.txt
+
+  - name: CN-CIDR
+    source: ruleset/cncidr.txt

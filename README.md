@@ -12,6 +12,8 @@
 | 规则集 | 条数 | 导入后指定动作 | 说明 |
 | --- | ---: | --- | --- |
 | [Lan](rules/Lan.arrs) | 18 | DIRECT | 局域网 / 私有地址、`.local`、`.home.arpa` |
+| [Direct-1](rules/Direct-1.arrs) + [Direct-2](rules/Direct-2.arrs) | 108,562 | DIRECT | 国内域名直连大集（Loyalsoldier 源，每日自动更新，超 10 万条拆两份） |
+| [CN-CIDR](rules/CN-CIDR.arrs) | 5,431 | DIRECT | 国内 IP 段直连（IPv4 + IPv6，每日自动更新） |
 | [AppleDirect](rules/AppleDirect.arrs) | 176 | DIRECT | App Store 下载、系统更新、地图、Siri、推送、中国区 iCloud 等国内 CDN 域名 + Apple 中国 IP 段 |
 | [AppleProxy](rules/AppleProxy.arrs) | 28 | US 节点 | `apple.com`、`icloud.com`、`mzstatic.com` 等宽后缀兜底 + Apple IP 段 |
 | [Instagram-Muse](rules/Instagram-Muse.arrs) | 58 | SJC 节点 | Instagram + Muse + WhatsApp（Anywhere 自带规则没有这三家） |
@@ -23,6 +25,9 @@
 
 ```text
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Lan.arrs
+https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Direct-1.arrs
+https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Direct-2.arrs
+https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/CN-CIDR.arrs
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/AppleDirect.arrs
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/AppleProxy.arrs
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Instagram-Muse.arrs
@@ -40,15 +45,13 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Migu.arrs
 
 ## 完整配置（自定义规则集就这些，不要再叠）
 
-国内直连的大集继续用已有仓库 [bsghr/surge-rules-anywhere](https://github.com/bsghr/surge-rules-anywhere)（Loyalsoldier 源，每日自动更新）：
-
 | 规则集 | 动作 |
 | --- | --- |
 | Lan（本仓库） | DIRECT |
 | AppleDirect（本仓库） | DIRECT |
 | AppleProxy（本仓库） | US 节点 |
-| Direct-1 / Direct-2（surge-rules-anywhere） | DIRECT |
-| CN-CIDR（surge-rules-anywhere） | DIRECT |
+| Direct-1 / Direct-2（本仓库） | DIRECT |
+| CN-CIDR（本仓库） | DIRECT |
 | Instagram-Muse（本仓库） | SJC 节点 |
 | EMBY（个人） | 按原样 |
 | OpenAI（本仓库，可选） | US 节点 |
@@ -64,4 +67,5 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Migu.arrs
 - AppleDirect / AppleProxy：由 Repcz/Tool 的 Egern AppleCN / AppleProxy 转换并精简（精确域名转后缀；AppleProxy 移除中国区域名与过宽的 `akadns.net`、`crashlytics.com`；Apple 中国 IP 段归入 AppleDirect）。
 - Instagram-Muse / OpenAI：由 bsghr/egern-rules 自建规则转换（ASN 规则 Anywhere 不支持，已省略）。
 - Talkatone：由 Repcz/Tool 的 Egern Talkatone 精简转换。Migu：单条后缀，与 Egern 配置一致。
+- Direct / CN-CIDR：Loyalsoldier Surge 规则由 `convert.py` 每日北京时间 07:00 自动转换（GitHub Actions），配置在 `rules.yml`。
 - Lan：私有地址段与本地后缀，手写。
