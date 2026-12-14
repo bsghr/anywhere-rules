@@ -1,0 +1,35 @@
+# Apple 其余流量走代理兜底（apple.com / icloud.com / mzstatic.com 等宽后缀 + Apple IP 段）。
+# 来源：Repcz/Tool Egern AppleProxy 转换；已移除中国区域名（走 AppleDirect）与过宽的 akadns.net、crashlytics.com。
+# 导入后必须在 Anywhere Routing 里指定 US 节点（如 SJC_Reality），不要留 Default，也不要选通用 PROXY（那会走默认节点）。
+# 与 AppleDirect 同为自定义层时，更具体的直连域名优先于这里的宽后缀。
+
+name = AppleProxy
+
+2, aaplimg.com
+2, apple-cloudkit.com
+2, apple-dns.net
+2, apple-livephotoskit.com
+2, apple-mapkit.com
+2, apple-support.akadns.net
+2, apple.co
+2, apple.com
+2, apple.com.akadns.net
+2, apple.comscoreresearch.com
+2, apple.news
+2, appsto.re
+2, appstore.com
+2, cdn-apple.com
+2, icloud-content.com
+2, icloud.com
+2, icloud.com.akadns.net
+2, itunes.com
+2, ls-apple.com.akadns.net
+2, me.com
+2, me.com.akadns.net
+2, mzstatic.com
+0, 17.0.0.0/8
+0, 192.35.50.0/24
+0, 198.183.17.0/24
+0, 205.180.175.0/24
+0, 63.92.224.0/19
+0, 65.199.22.0/23

@@ -1,0 +1,64 @@
+# Instagram-Muse-WhatsApp (Anywhere .arrs)
+# 由 encore 自建 Egern 规则转换；精确域名转为后缀（Anywhere 无精确域名类型，会连带子域名）；ASN 规则 Anywhere 不支持，已省略。建议出口：LAX。
+# 导入后在 Anywhere Routing 里给本规则集指定出口节点；文件本身不指定节点。
+
+name = Instagram-Muse-WhatsApp
+
+2, meta-ohttp-config-prod.fastly-edge.com
+2, meta-ohttp-relay-prod.fastly-edge.com
+2, hatch.club
+2, node.hatch.one
+2, fbcdn-a.akamaihd.net
+2, muse.ai
+2, museai.com
+2, meta.ai
+2, metaaiusercontent.com
+2, metaaivm.com
+2, ecto1usercontent.com
+2, ecto1.ai
+2, meta-agents-apps.workers.dev
+2, atmeta.com
+2, llama.com
+2, llamameta.net
+2, vibes.ai
+2, meta.com
+2, facebook.com
+2, facebook.net
+2, fb.com
+2, fb.me
+2, fbcdn.com
+2, fbcdn.net
+2, fbsbx.com
+2, fbsbx.net
+2, tfbnw.net
+2, accountkit.com
+2, whatsapp.com
+2, whatsapp.net
+2, whatsapp.biz
+2, wa.me
+2, instagram.com
+2, cdninstagram.com
+2, igcdn.com
+2, ig.me
+2, instagr.am
+0, 31.13.24.0/21
+0, 31.13.64.0/18
+0, 45.64.40.0/22
+0, 57.144.0.0/14
+0, 66.220.144.0/20
+0, 69.63.176.0/20
+0, 69.171.224.0/19
+0, 74.119.76.0/22
+0, 102.132.96.0/20
+0, 103.4.96.0/22
+0, 129.134.0.0/17
+0, 157.240.0.0/17
+0, 157.240.192.0/18
+0, 163.70.128.0/17
+0, 173.252.64.0/18
+0, 179.60.192.0/22
+0, 185.60.216.0/22
+0, 185.89.216.0/22
+0, 204.15.20.0/22
+1, 2620:0:1c00::/40
+1, 2a03:2880::/32

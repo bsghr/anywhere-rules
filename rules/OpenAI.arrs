@@ -1,0 +1,19 @@
+# OpenAI (Anywhere .arrs)
+# 由 encore 自建 Egern 精简版转换；精确登录域名转为后缀。建议出口：US。
+# 导入后在 Anywhere Routing 里给本规则集指定出口节点；文件本身不指定节点。
+
+name = OpenAI
+
+2, cdn.workos.com
+2, forwarder.workos.com
+2, setup.workos.com
+2, challenges.cloudflare.com
+2, client-api.arkoselabs.com
+2, events.statsigapi.net
+2, chatgpt.com
+2, openai.com
+2, oaistatic.com
+2, oaiusercontent.com
+2, oaistatsig.com
+2, openaimerge.com
+2, sora.com
