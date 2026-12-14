@@ -1,0 +1,16 @@
+# Talkatone 走 US（与 Egern 配置一致，指定 SJC 节点）。
+# 来源：Repcz/Tool Egern Talkatone 转换并精简：保留 talkatone.com、tktn.at、tktn.be 与通话 IP 段；
+# 移除夹带的广告/统计域名（agkn、inmobi、kochava、crashlytics、cohere、tenor 等），它们走默认出口不影响通话。
+# 通话 IP 段沿用上游，服务器换 IP 时可能漏，通话异常时先查这里。
+# 导入后必须指定 SJC 节点，不要留 Default。
+
+name = Talkatone
+
+2, talkatone.com
+2, tktn.at
+2, tktn.be
+0, 205.164.56.0/24
+0, 216.172.154.0/24
+0, 50.117.27.0/24
+0, 63.251.124.0/24
+0, 69.46.75.0/24

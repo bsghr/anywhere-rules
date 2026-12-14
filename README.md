@@ -16,6 +16,8 @@
 | [AppleProxy](rules/AppleProxy.arrs) | 28 | US 节点 | `apple.com`、`icloud.com`、`mzstatic.com` 等宽后缀兜底 + Apple IP 段 |
 | [Instagram-Muse](rules/Instagram-Muse.arrs) | 58 | SJC 节点 | Instagram + Muse + WhatsApp（Anywhere 自带规则没有这三家） |
 | [OpenAI](rules/OpenAI.arrs) | 13 | US 节点 | 可选。只用网页版 ChatGPT 时自带规则已够；用 OpenAI API / Sora / Codex 再加 |
+| [Talkatone](rules/Talkatone.arrs) | 8 | SJC 节点 | 核心域名 + 通话 IP 段，已剔除夹带的广告/统计域名 |
+| [Migu](rules/Migu.arrs) | 1 | JP 节点 | 咪咕调度域名，与 Egern 配置一致 |
 
 订阅地址（raw 直链）：
 
@@ -25,6 +27,8 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/AppleDirect.ar
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/AppleProxy.arrs
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Instagram-Muse.arrs
 https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/OpenAI.arrs
+https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Talkatone.arrs
+https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Migu.arrs
 ```
 
 注意：
@@ -48,6 +52,8 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/OpenAI.arrs
 | Instagram-Muse（本仓库） | SJC 节点 |
 | EMBY（个人） | 按原样 |
 | OpenAI（本仓库，可选） | US 节点 |
+| Talkatone（本仓库） | SJC 节点 |
+| Migu（本仓库） | JP 节点 |
 
 自带服务规则保持原样指定出口（Telegram / X / TikTok / ChatGPT → US，YouTube → SG，Spotify → TW，Google / Netflix / Claude → 默认），自带国家分流选中国，默认节点 FRA。
 
@@ -57,4 +63,5 @@ https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/OpenAI.arrs
 
 - AppleDirect / AppleProxy：由 Repcz/Tool 的 Egern AppleCN / AppleProxy 转换并精简（精确域名转后缀；AppleProxy 移除中国区域名与过宽的 `akadns.net`、`crashlytics.com`；Apple 中国 IP 段归入 AppleDirect）。
 - Instagram-Muse / OpenAI：由 bsghr/egern-rules 自建规则转换（ASN 规则 Anywhere 不支持，已省略）。
+- Talkatone：由 Repcz/Tool 的 Egern Talkatone 精简转换。Migu：单条后缀，与 Egern 配置一致。
 - Lan：私有地址段与本地后缀，手写。

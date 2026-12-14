@@ -1,0 +1,7 @@
+# 咪咕走 JP（与 Egern 配置一致，指定 JP 节点）。
+# 只有一条调度域名后缀；比 Direct 大集里的 cmvideo.cn 更具体，同层内更深后缀优先，不会被直连抢走。
+# 导入后必须指定 JP 节点，不要留 Default。
+
+name = Migu
+
+2, gslbserv.itv.cmvideo.cn
