@@ -6,6 +6,7 @@ routing = 1
 2, local
 2, home.arpa
 2, lan
+2, asus.com
 0, 0.0.0.0/8
 0, 10.0.0.0/8
 0, 100.64.0.0/10
