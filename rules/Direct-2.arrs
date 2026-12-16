@@ -1,48 +1,8 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8562
+# Rules: 8518
 
-2, yfdurl19.com
-2, yfdurl2.com
-2, yfdurl20.com
-2, yfdurl3.com
-2, yfdurl4.com
-2, yfdurl5.com
-2, yfdurl6.com
-2, yfdurl7.com
-2, yfdurl8.com
-2, yfdurl9.com
-2, yfdxs.com
-2, yfdyf.com
-2, yffood.com
-2, yffy120.com
-2, yffzkl.com
-2, yfgg.com
-2, yfgj68.com
-2, yfhcname2.com
-2, yfhex.com
-2, yfhl.net
-2, yfhospital.com
-2, yfhxtech.com
-2, yfinds.com
-2, yfiot.com
-2, yfisher.com
-2, yfjiakao.com
-2, yfklxz.com
-2, yflcloud.online
-2, yfldocker.com
-2, yfm99.com
-2, yfmac.com
-2, yfmhgf.com
-2, yfp2p.net
-2, yfpayment.com
-2, yfqh.tech
-2, yfsail.net
-2, yfscdn.net
-2, yfservice.com
-2, yfsteel.com
-2, yfswjt.com
 2, yfswny.com
 2, yftxt.com
 2, yfty88.com
@@ -5722,7 +5682,6 @@ routing = 1
 2, zhonghuamba.com
 2, zhonghuameiwang.com
 2, zhonghuanjianbj.com
-2, zhonghuanus.com
 2, zhonghuaqiming.com
 2, zhonghuasuan.com
 2, zhonghuaying.com
@@ -5838,7 +5797,6 @@ routing = 1
 2, zhongxinwei.net
 2, zhongxinzhongxue.com
 2, zhongxisunve.com
-2, zhongxues.com
 2, zhongxuewuyou.net
 2, zhongxuewy.net
 2, zhongxunrunda.com
@@ -7711,7 +7669,6 @@ routing = 1
 2, zssmk.net
 2, zssph.com
 2, zsswjt.com
-2, zssxyy.com
 2, zsszsh.com
 2, zsszyy.com
 2, zstack.io
@@ -8014,7 +7971,6 @@ routing = 1
 2, zushoushou.com
 2, zuszw.com
 2, zutingwan.com
-2, zuulee.com
 2, zuwuzhuyi.com
 2, zuxiaoqi.com
 2, zuxiaoyi.com
