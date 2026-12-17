@@ -1,0 +1,13 @@
+# Google Voice 走 US（指定 SJC 节点），与 egern-rules 的 GoogleVoice 内容对齐。
+# 来源：Google Workspace Voice 连接要求官方清单；只收 Voice 专属域名与媒体 IP 段，
+# 不整域劫持 google.com / googleapis.com 等通用域名。
+# 导入后必须指定 SJC 节点，不要留 Default。
+
+name = GoogleVoice
+
+2, voice.google.com
+2, stun.l.google.com
+2, telephony.goog
+0, 74.125.39.0/24
+0, 74.125.250.129/32
+1, 2001:4860:4864:2::/64
