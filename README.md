@@ -14,5 +14,6 @@ Anywhere 分流规则集（`.arrs`）。
 | OpenAI | OpenAI | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/OpenAI.arrs |
 | Talkatone | Talkatone | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Talkatone.arrs |
 | Migu | 咪咕 | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Migu.arrs |
+| GoogleVoice | Google Voice | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/GoogleVoice.arrs |
 
 Direct 与 CN-CIDR 由 GitHub Actions 每日自动更新，源为 Loyalsoldier Surge 规则，转换配置见 `rules.yml` 与 `convert.py`。
