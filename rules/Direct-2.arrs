@@ -1,8 +1,90 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8518
+# Rules: 8607
 
+2, yezaifei.com
+2, yezhuwq.com
+2, yezhuwuyou.com
+2, yezi66.xyz
+2, yeziapp.com
+2, yezipi.net
+2, yeziting.com
+2, yezixigame.com
+2, yezixueyuan.com
+2, yezizhu.com
+2, yezizx.com
+2, yf-ec.com
+2, yf0008168.com
+2, yf77.com
+2, yfa399.com
+2, yfanad.com
+2, yfanads.com
+2, yfanqie.com
+2, yfbudong.com
+2, yfbzb.com
+2, yfcache.com
+2, yfcalc.com
+2, yfcdn.net
+2, yfchuhai.com
+2, yfcity.net
+2, yfcloud.com
+2, yfd.xyz
+2, yfdc.net
+2, yfds168.com
+2, yfdts.net
+2, yfdurl.com
+2, yfdurl0.com
+2, yfdurl1.com
+2, yfdurl10.com
+2, yfdurl11.com
+2, yfdurl12.com
+2, yfdurl13.com
+2, yfdurl14.com
+2, yfdurl15.com
+2, yfdurl16.com
+2, yfdurl17.com
+2, yfdurl18.com
+2, yfdurl19.com
+2, yfdurl2.com
+2, yfdurl20.com
+2, yfdurl3.com
+2, yfdurl4.com
+2, yfdurl5.com
+2, yfdurl6.com
+2, yfdurl7.com
+2, yfdurl8.com
+2, yfdurl9.com
+2, yfdxs.com
+2, yfdyf.com
+2, yffood.com
+2, yffy120.com
+2, yffzkl.com
+2, yfgg.com
+2, yfgj68.com
+2, yfhcname2.com
+2, yfhex.com
+2, yfhl.net
+2, yfhospital.com
+2, yfhxtech.com
+2, yfinds.com
+2, yfiot.com
+2, yfisher.com
+2, yfjiakao.com
+2, yfklxz.com
+2, yflcloud.online
+2, yfldocker.com
+2, yfm99.com
+2, yfmac.com
+2, yfmhgf.com
+2, yfp2p.net
+2, yfpayment.com
+2, yfqh.tech
+2, yfsail.net
+2, yfscdn.net
+2, yfservice.com
+2, yfsteel.com
+2, yfswjt.com
 2, yfswny.com
 2, yftxt.com
 2, yfty88.com
@@ -91,7 +173,6 @@ routing = 1
 2, yhggroup.com
 2, yhgmjf.com
 2, yhgzjt.com
-2, yhhh8888.com
 2, yhhjcc.com
 2, yhhotel.com
 2, yhidc.com
@@ -291,6 +372,7 @@ routing = 1
 2, yifan211.com
 2, yifancdn.com
 2, yifancn.com
+2, yifanera.com
 2, yifanggl.com
 2, yifanghy.com
 2, yifanmedia.net
@@ -410,7 +492,6 @@ routing = 1
 2, yikaiye.net
 2, yikang.work
 2, yikang1977.com
-2, yikanxs.com
 2, yikao88.com
 2, yikaoapp.com
 2, yikaochacha.com
@@ -443,6 +524,7 @@ routing = 1
 2, yilianyixue.com
 2, yilibabyclub.com
 2, yilicar.com
+2, yilihui.com
 2, yilihuo.com
 2, yiliit.com
 2, yilijet.com
@@ -693,6 +775,7 @@ routing = 1
 2, yinuobeidiao.com
 2, yinuochina.com
 2, yinuoedu.net
+2, yinuofuli.com
 2, yinuotech.com
 2, yinxiang.com
 2, yinxiangart.com
@@ -1089,6 +1172,7 @@ routing = 1
 2, yjs-cdn9.com
 2, yjscloud.com
 2, yjsershi.com
+2, yjshai.com
 2, yjsmodel.com
 2, yjsry.com
 2, yjssishisi.com
@@ -1581,7 +1665,6 @@ routing = 1
 2, yongmei0537.com
 2, yongnangroup.com
 2, yongootech.com
-2, yongqianbao.com
 2, yongridt.com
 2, yongsheng-sl.com
 2, yongshenggroup.com
@@ -1641,6 +1724,7 @@ routing = 1
 2, yoooooooooo.com
 2, yoopu.me
 2, yooquma.com
+2, yoouxuan.com
 2, yooxlife.com
 2, yooxun.com
 2, yooyo.com
@@ -2247,6 +2331,7 @@ routing = 1
 2, ysczw.com
 2, ysdaima.com
 2, ysdp.online
+2, ysdps.com
 2, ysedu.com
 2, ysej.com
 2, ysemi.com
@@ -3592,6 +3677,7 @@ routing = 1
 2, yykj8775.com
 2, yykpx.com
 2, yylending.com
+2, yylit.com
 2, yylivens.com
 2, yylm.org
 2, yymedias.com
@@ -3988,7 +4074,6 @@ routing = 1
 2, zatanb1.com
 2, zatest.com
 2, zaticdn.com
-2, zattc.com
 2, zawomkv.com
 2, zaxdcredit.com
 2, zaxline.com
@@ -5371,6 +5456,7 @@ routing = 1
 2, zhijieguo.com
 2, zhijin.com
 2, zhijinwang.com
+2, zhijiwenhua.xyz
 2, zhijizhibi.com
 2, zhikaiis.com
 2, zhikao100.com
@@ -5770,6 +5856,7 @@ routing = 1
 2, zhongtaitrust.com
 2, zhongtefamen.com
 2, zhongtieyintong.com
+2, zhongtmz.com
 2, zhongtong.com
 2, zhongtongshe.com
 2, zhongtou.co
@@ -7410,6 +7497,7 @@ routing = 1
 2, zongyionline.com
 2, zongyiphone.com
 2, zonhen.com
+2, zonlihome.com
 2, zonsengroup.com
 2, zonsenmotor.com
 2, zonst.com
@@ -8081,6 +8169,7 @@ routing = 1
 2, zxfwgj.com
 2, zxgcloud.com
 2, zxgj56.com
+2, zxgjw.com
 2, zxgongshui.com
 2, zxgroup.com
 2, zxgstock.com
