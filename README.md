@@ -15,5 +15,7 @@ Anywhere 分流规则集（`.arrs`）。
 | Talkatone | Talkatone | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Talkatone.arrs |
 | Migu | 咪咕 | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Migu.arrs |
 | GoogleVoice | Google Voice | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/GoogleVoice.arrs |
+| Tencent | 微信 / 企业微信 / QQ 直连 | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Tencent.arrs |
+| Douyin | 抖音直连 | https://raw.githubusercontent.com/bsghr/anywhere-rules/main/rules/Douyin.arrs |
 
 Direct 与 CN-CIDR 由 GitHub Actions 每日自动更新，源为 Loyalsoldier Surge 规则，转换配置见 `rules.yml` 与 `convert.py`。

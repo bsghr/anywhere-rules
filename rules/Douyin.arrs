@@ -1,0 +1,28 @@
+# 抖音核心域名与字节系 CDN 直连。
+# 来源: Loyalsoldier direct 名单中的抖音/字节系域名核对后收录。
+# 导入后确认动作是 DIRECT；routing=1 仅首次导入生效。
+
+name = Douyin
+routing = 1
+
+2, amemv.com
+2, bytedance.com
+2, byteimg.com
+2, douyin.com
+2, douyincdn.com
+2, douyinliving.com
+2, douyinpay.com
+2, douyinpic.com
+2, douyinstatic.com
+2, douyinvod.com
+2, idouyinpic.com
+2, idouyinstatic.com
+2, idouyinvod.com
+2, iesdouyin.com
+2, open-douyin.com
+2, pstatp.com
+2, searchpstatp.com
+2, snssdk.com
+2, zijieapi.com
+2, zijiecdn.com
+2, zijieimg.com
