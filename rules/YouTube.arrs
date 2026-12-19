@@ -1,0 +1,19 @@
+# YouTube 域名。来源: Repcz/Tool YouTube.yaml 清洗转换
+# （剔除 keyword，精确域名转为后缀）。
+# 导入后指定对应地区节点，不要留 Default。
+
+name = YouTube
+
+2, googlevideo.com
+2, gvt2.com
+2, withyoutube.com
+2, youtu.be
+2, youtube-nocookie.com
+2, youtube.com
+2, youtubeeducation.com
+2, youtubegaming.com
+2, youtubekids.com
+2, yt.be
+2, ytimg.com
+2, youtubei.googleapis.com
+2, yt3.ggpht.com
