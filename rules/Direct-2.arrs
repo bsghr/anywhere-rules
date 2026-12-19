@@ -1,35 +1,8 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8321
+# Rules: 8293
 
-2, yichengwlkj.com
-2, yichenlawfirm.com
-2, yicheshi.com
-2, yichi.tech
-2, yichip.com
-2, yichuan.net
-2, yichuyifan.com
-2, yickd.com
-2, yiclear.com
-2, yicloud.org
-2, yicode.tech
-2, yicoe.com
-2, yicongfound.org
-2, yiconmed.com
-2, yicuba.com
-2, yicungn.com
-2, yicx.com
-2, yida6666.com
-2, yidaba.com
-2, yidachem.com
-2, yidachina.com
-2, yidadrillcollar.com
-2, yidagas.com
-2, yidahospital.com
-2, yidai.com
-2, yidaidai.com
-2, yidaointernational.com
 2, yidaomall.com
 2, yidaomobi.com
 2, yidaplay.com
@@ -177,7 +150,6 @@ routing = 1
 2, yijia5.com
 2, yijiakao.com
 2, yijian-app.com
-2, yijian119.com
 2, yijianjiexi.com
 2, yijianlogo.com
 2, yijianqutu.com
@@ -4160,7 +4132,6 @@ routing = 1
 2, zeruns.com
 2, zerustech.com
 2, zesee.com
-2, zeshengproject.com
 2, zeshengshun.online
 2, zeshengtecphar.com
 2, zesidasi.com
@@ -7278,6 +7249,7 @@ routing = 1
 2, zp515.com
 2, zparking-tech.com
 2, zpascal.net
+2, zpath.vip
 2, zpb365.com
 2, zpc-cn.com
 2, zpcdi.com
