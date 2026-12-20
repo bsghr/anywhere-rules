@@ -1,8 +1,9 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8293
+# Rules: 8294
 
+2, yidaointernational.com
 2, yidaomall.com
 2, yidaomobi.com
 2, yidaplay.com
