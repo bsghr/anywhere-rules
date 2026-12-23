@@ -1,52 +1,8 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8201
+# Rules: 8155
 
-2, yigeban.com
-2, yigecun.com
-2, yigerlife.com
-2, yigomob.com
-2, yigongdcs.com
-2, yigonghl.com
-2, yigood.net
-2, yigoonet.com
-2, yigouu.com
-2, yiguanba.com
-2, yiguanghuagong.com
-2, yiguo.com
-2, yihafo.com
-2, yihaikerry.net
-2, yihaishijia.com
-2, yihaisoft.com
-2, yihang.info
-2, yihao.com
-2, yihao01.com
-2, yihaocar.com
-2, yihaodian.com
-2, yihaodianimg.com
-2, yihaojiaju.com
-2, yihaomen.com
-2, yihaoranjd.com
-2, yihaoyunche.com
-2, yihchina.com
-2, yiheda.com
-2, yihedoors.com
-2, yihegroup.com
-2, yihekf.com
-2, yihengyt.com
-2, yiherubber.com
-2, yihexingyao.com
-2, yihong1718.com
-2, yihtc.com
-2, yihu.com
-2, yihu365.com
-2, yihuacomputer.com
-2, yihuajiaoyu.com
-2, yihuan.org
-2, yihubaijia.com
-2, yihubaiying.com
-2, yihubg.com
 2, yihuichuang.com
 2, yihuikeji.vip
 2, yihuimg.com
@@ -4547,7 +4503,6 @@ routing = 1
 2, zhangyupeng.com
 2, zhangzepower.com
 2, zhangzhao.me
-2, zhangzhengfan.com
 2, zhangzhongpei.com
 2, zhangzhongyun.com
 2, zhangzhuo.ltd
@@ -5214,7 +5169,6 @@ routing = 1
 2, zhiyoubao.com
 2, zhiyousx.com
 2, zhiys.com
-2, zhiyu-china.com
 2, zhiyuan-robot.com
 2, zhiyuanbang.com
 2, zhiyuanshijie.com
