@@ -1,72 +1,8 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8155
+# Rules: 8093
 
-2, yihuichuang.com
-2, yihuikeji.vip
-2, yihuimg.com
-2, yihuiyun.net
-2, yihun.com
-2, yihuohao.com
-2, yiibai.com
-2, yiichina.com
-2, yiigle.com
-2, yiihuu.com
-2, yiii.net
-2, yiinet.net
-2, yiiwo.com
-2, yijia-ai.com
-2, yijia.com
-2, yijia.ink
-2, yijia5.com
-2, yijiakao.com
-2, yijian-app.com
-2, yijianjiexi.com
-2, yijianlogo.com
-2, yijianqutu.com
-2, yijianzj.com
-2, yijiaqin.com
-2, yijiaren3413.com
-2, yijiawang.com
-2, yijiebuyi.com
-2, yijiedai.com
-2, yijifen.com
-2, yijimaoyi.com
-2, yijinghong.com
-2, yijingji.com
-2, yijingxiehui.net
-2, yijintong.net
-2, yijirecovery.com
-2, yijiupi.com
-2, yijiuplus.com
-2, yijueculture.com
-2, yijuedesign.com
-2, yijueweb.com
-2, yijun77.com
-2, yikai.com
-2, yikaiye.com
-2, yikaiye.net
-2, yikang.work
-2, yikang1977.com
-2, yikao88.com
-2, yikaoapp.com
-2, yikaochacha.com
-2, yikeapi.com
-2, yikebus.com
-2, yikedou.com
-2, yikeou.com
-2, yiketalks.com
-2, yiketianqi.com
-2, yikeweiqi.com
-2, yikexue.com
-2, yikezhengxing.com
-2, yikouhy.com
-2, yikuaide.com
-2, yikuaiqu.com
-2, yikuaixiu.com
-2, yikuns.com
-2, yikuyi.com
 2, yilantop.com
 2, yilanvaas.com
 2, yile8.com
@@ -315,7 +251,6 @@ routing = 1
 2, yinmaojx.com
 2, yinmishu.com
 2, yinning.vip
-2, yinongtao.com
 2, yinpiao.com
 2, yinqiao.com
 2, yinqiaogroup.com
@@ -334,6 +269,7 @@ routing = 1
 2, yinuoedu.net
 2, yinuofuli.com
 2, yinuotech.com
+2, yinxhu.com
 2, yinxiang.com
 2, yinxiangart.com
 2, yinxianggame.com
@@ -387,6 +323,7 @@ routing = 1
 2, yiqi.com
 2, yiqi35.com
 2, yiqi4.com
+2, yiqiaigc.com
 2, yiqianbao.com
 2, yiqianbao.net
 2, yiqianlian.com
@@ -3960,6 +3897,7 @@ routing = 1
 2, zen-est.com
 2, zencheer.com
 2, zengenti.com
+2, zengjt.com
 2, zengjunpeng.com
 2, zengjunyin.com
 2, zenglong3d.com
@@ -5627,7 +5565,6 @@ routing = 1
 2, zhugeculture.com
 2, zhugefang.com
 2, zhugeio.com
-2, zhugejianzhi.com
 2, zhugexuetang.com
 2, zhuhai-holitel.com
 2, zhuhaidutyfree.com
@@ -6628,6 +6565,7 @@ routing = 1
 2, zjxindongyang.com
 2, zjxindu.com
 2, zjxinghe.com
+2, zjxingyun.xin
 2, zjxinyun.com
 2, zjxjrc.com
 2, zjxlmb.com
