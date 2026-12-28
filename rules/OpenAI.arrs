@@ -6,6 +6,7 @@ name = OpenAI
 
 2, cdn.workos.com
 2, forwarder.workos.com
+2, frontend-apps-multi-region.workos.com
 2, setup.workos.com
 2, challenges.cloudflare.com
 2, client-api.arkoselabs.com
