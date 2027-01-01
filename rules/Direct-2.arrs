@@ -1,8 +1,50 @@
 name = Direct-2
 routing = 1
 # Source: ruleset/direct.txt
-# Rules: 8563
+# Rules: 8610
 
+2, yeyulingfeng.com
+2, yeyun.com
+2, yezaifei.com
+2, yezhuwq.com
+2, yezhuwuyou.com
+2, yezi66.xyz
+2, yeziapp.com
+2, yezipi.net
+2, yeziting.com
+2, yezixigame.com
+2, yezixueyuan.com
+2, yezizhu.com
+2, yezizx.com
+2, yf-ec.com
+2, yf0008168.com
+2, yf77.com
+2, yfa399.com
+2, yfanad.com
+2, yfanads.com
+2, yfanqie.com
+2, yfbudong.com
+2, yfbzb.com
+2, yfcache.com
+2, yfcalc.com
+2, yfcdn.net
+2, yfchuhai.com
+2, yfcity.net
+2, yfcloud.com
+2, yfd.xyz
+2, yfdc.net
+2, yfds168.com
+2, yfdts.net
+2, yfdurl.com
+2, yfdurl0.com
+2, yfdurl1.com
+2, yfdurl10.com
+2, yfdurl11.com
+2, yfdurl12.com
+2, yfdurl13.com
+2, yfdurl14.com
+2, yfdurl15.com
+2, yfdurl16.com
 2, yfdurl17.com
 2, yfdurl18.com
 2, yfdurl19.com
@@ -1659,6 +1701,7 @@ routing = 1
 2, yonjan.com
 2, yonkersz.com
 2, yonlive.com
+2, yonsuite.com
 2, yonthin.com
 2, yonyou.com
 2, yonyouaud.com
@@ -2933,6 +2976,7 @@ routing = 1
 2, yundangnet.com
 2, yundaomen.com
 2, yundasys.com
+2, yundeeiot.com
 2, yundianseo.com
 2, yundiantech.com
 2, yundingdun.com
@@ -3069,6 +3113,7 @@ routing = 1
 2, yunmianqian.com
 2, yunmoseo.com
 2, yunmoxing.com
+2, yunmu.plus
 2, yunn-tech.com
 2, yunna.me
 2, yunnan.vip
@@ -3542,6 +3587,7 @@ routing = 1
 2, yxtidc.com
 2, yxtk.xyz
 2, yxttzb.com
+2, yxtv.online
 2, yxtvg.com
 2, yxuankeji.com
 2, yxun.net
@@ -7305,6 +7351,7 @@ routing = 1
 2, zmnh.com
 2, zmnjtwx.com
 2, zmnoa.com
+2, zmoyun.com
 2, zmpal.com
 2, zmqdez.ru
 2, zmqh.com
